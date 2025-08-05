@@ -1,1 +1,1 @@
-# covidwebsite
+# Manual Testing Practice
